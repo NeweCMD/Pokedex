@@ -86,6 +86,8 @@ main #nom {
     font-size: 2em;
     font-weight: bold;
     width: 75%;
+    text-align: center;
+    align-self: center;
 }
 main #types {
     border: 5px rgb(87, 213, 255) solid;
